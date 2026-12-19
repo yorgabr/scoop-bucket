@@ -1,5 +1,5 @@
 {
-    "version": "0.0.0",
+    "version": "2.1.1",
     "description": "PowerShell 5.1 backup orchestration on Restic: GFS retention, DPAPI credentials, scheduled jobs and restore tests, without admin rights.",
     "homepage": "https://github.com/yorgabr/Tamias",
     "license": "MIT",
@@ -11,8 +11,8 @@
     "suggest": {
         "restic": "restic"
     },
-    "url": "https://github.com/yorgabr/Tamias/releases/download/v0.0.0/Tamias-0.0.0.zip",
-    "hash": "0000000000000000000000000000000000000000000000000000000000000000",
+    "url": "https://github.com/yorgabr/Tamias/releases/download/v2.1.1/Tamias-2.1.1.zip",
+    "hash": "550db2c6c24a790852a5da8433eea30500247bcb7a3f909f75ca822992bc565e",
     "psmodule": {
         "name": "Tamias"
     },

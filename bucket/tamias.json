@@ -1,0 +1,28 @@
+{
+    "version": "0.0.0",
+    "description": "PowerShell 5.1 backup orchestration on Restic: GFS retention, DPAPI credentials, scheduled jobs and restore tests, without admin rights.",
+    "homepage": "https://github.com/yorgabr/Tamias",
+    "license": "MIT",
+    "notes": [
+        "Tamias is a PowerShell module: run 'Import-Module Tamias' (or just 'tamias') in Windows PowerShell 5.1.",
+        "It uses restic.exe from PATH when present ('scoop install restic'), otherwise it downloads a pinned, SHA256-checked restic.",
+        "Scheduled jobs import Tamias by name, so 'scoop update tamias' also updates them."
+    ],
+    "suggest": {
+        "restic": "restic"
+    },
+    "url": "https://github.com/yorgabr/Tamias/releases/download/v0.0.0/Tamias-0.0.0.zip",
+    "hash": "0000000000000000000000000000000000000000000000000000000000000000",
+    "psmodule": {
+        "name": "Tamias"
+    },
+    "checkver": {
+        "github": "https://github.com/yorgabr/Tamias"
+    },
+    "autoupdate": {
+        "url": "https://github.com/yorgabr/Tamias/releases/download/v$version/Tamias-$version.zip",
+        "hash": {
+            "url": "$url.sha256"
+        }
+    }
+}
